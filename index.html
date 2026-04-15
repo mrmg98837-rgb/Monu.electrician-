@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>मोनू इलेक्ट्रिकल सेवाएँ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Poppins', 'Arial', sans-serif;
+        }
+        body {
+            background: #f0f2f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 20px 25px 40px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #d32f2f;
+            text-align: center;
+            border-bottom: 3px solid #ff9800;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 10px;
+            padding-bottom: 8px;
+        }
+        .header-center {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .subhead {
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #333;
+            margin-top: 10px;
+        }
+        .tagline {
+            background: #ff9800;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 20px 0;
+            font-size: 1.2rem;
+        }
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .service-card {
+            background: #fff3e0;
+            padding: 12px 20px;
+            border-radius: 40px;
+            font-weight: bold;
+            color: #bf360c;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-size: 1rem;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            color: #d32f2f;
+            margin: 30px 0 15px 0;
+            border-left: 6px solid #ff9800;
+            padding-left: 15px;
+        }
+        .list-items {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0;
+        }
+        .list-items li {
+            background: #e8eaf6;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-weight: 500;
+        }
+        .call-btn {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 60px;
+            text-decoration: none;
+            margin: 15px 0;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .call-btn:hover {
+            background: #388e3c;
+            transform: scale(1.02);
+        }
+        .booking-section {
+            background: #e1f5fe;
+            padding: 20px;
+            border-radius: 25px;
+            margin: 30px 0;
+        }
+        .review-section {
+            background: #fff8e1;
+            padding: 20px;
+            border-radius: 25px;
+            margin-top: 20px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 16px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+        button {
+            background: #ff9800;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 40px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #f57c00;
+            color: white;
+        }
+        .review-card {
+            background: white;
+            padding: 12px;
+            border-radius: 20px;
+            margin-top: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .star-rating {
+            color: #ffb400;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+        }
+        hr {
+            margin: 20px 0;
+        }
+        footer {
+            text-align: center;
+            margin-top: 35px;
+            color: #555;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 650px) {
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header-center">
+        <h1>⚡ मोनू इलेक्ट्रिकल सेवाएँ</h1>
+        <div class="subhead">इलेक्ट्रिकल शिक्षण ⚡ प्रशिक्षण</div>
+    </div>
+
+    <!-- यहाँ "घर, दुकान, ऑफिस" कर दिया गया है -->
+    <div class="tagline">
+        🔧 घर, दुकान, ऑफिस की वायरिंग | फ्यूज़ | इन्वर्टर | जनरेटर | AC रिपेयरिंग 🔧 <br>
+        🕒 24x7 सेवा | 📞 तुरंत सहायता
+    </div>
+
+    <!-- हमारी सेवाएँ -->
+    <div class="section-title">🔹 हमारी सेवाएँ</div>
+    <ul class="list-items">
+        <li>चेयर लाइनिंग</li>
+        <li>बैंकिंग</li>
+        <li>एयरलाइनिंग</li>
+        <li>डिजिटल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+        <li>✅ AC रिपेयरिंग</li>
+    </ul>
+
+    <div class="section-title">🔸 प्रयास एवं सुविधाएँ</div>
+    <ul class="list-items">
+        <li>प्रोफ़ाइल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+    </ul>
+
+    <div class="section-title">🔹 हमारी सेवाएँ (विस्तृत)</div>
+    <ul class="list-items">
+        <li>चेयर लाइनिंग</li>
+        <li>बैंकिंग</li>
+        <li>एयरलाइनिंग</li>
+        <li>डिजिटल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+        <li>❄️ AC रिपेयरिंग</li>
+    </ul>
+
+    <div class="section-title">🔸 प्रयास और शामिलियाँ</div>
+    <ul class="list-items">
+        <li>सुरक्षित और आधुनिक व्यापक लाइनिंग</li>
+        <li>प्रोफ़ाइल लाइनिंग</li>
+        <li>स्कूल लाइनिंग</li>
+    </ul>
+
+    <!-- कॉल बटन -->
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="tel:+919876543210" class="call-btn">📞 कॉल करें : 24x7</a>
+    </div>
+
+    <!-- ========== स्लॉट बुक करें (पहले था "स्टोर बुकिंग") ========== -->
+    <div class="booking-section" id="bookingSection">
+        <h2 style="color:#bf360c;">📅 स्लॉट बुक करें</h2>
+        <p>अपनी जानकारी भरें – स्लॉट बुक करने के बाद आप रिव्यू दे सकते हैं</p>
+        <form id="bookingForm">
+            <input type="text" id="customerName" placeholder="आपका नाम *" required>
+            <input type="tel" id="customerMobile" placeholder="मोबाइल नंबर *" required>
+            <input type="text" id="storeAddress" placeholder="घर / दुकान / ऑफिस का पता" required>
+            <select id="serviceType" required>
+                <option value="">सेवा चुनें</option>
+                <option>वायरिंग</option>
+                <option>AC रिपेयरिंग</option>
+                <option>इन्वर्टर / जनरेटर</option>
+                <option>लाइनिंग</option>
+                <option>अन्य</option>
+            </select>
+            <button type="submit">✅ स्लॉट बुक करें</button>
+        </form>
+        <div id="bookingMessage" style="margin-top: 15px; font-weight: bold; color: #2e7d32;"></div>
+    </div>
+
+    <!-- रिव्यू देने का सेक्शन -->
+    <div class="review-section" id="reviewSection" style="display: none;">
+        <h2>⭐ अपना रिव्यू दें</h2>
+        <p>आपने हमारे यहाँ स्लॉट बुक किया है। कृपया अपना अनुभव साझा करें:</p>
+        <div id="ratingStars" class="star-rating" style="font-size: 2rem; cursor: pointer;">
+            ☆☆☆☆☆
+        </div>
+        <input type="hidden" id="selectedRating" value="0">
+        <textarea id="reviewText" rows="3" placeholder="अपनी राय यहाँ लिखें... (सेवा, सफाई, समय पर काम आदि)" style="width: 100%;"></textarea>
+        <button id="submitReviewBtn">📝 रिव्यू सबमिट करें</button>
+        <div id="reviewSuccess" style="margin-top: 12px; color: green;"></div>
+        
+        <hr>
+        <h3>📢 ग्राहकों के रिव्यू</h3>
+        <div id="allReviews">
+            <p style="color: gray;">अभी कोई रिव्यू नहीं। स्लॉट बुक करने के बाद पहला रिव्यू आप दें!</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 मोनू इलेक्ट्रिकल सेवाएँ | सुरक्षित, भरोसेमंद और 24x7 उपलब्ध
+    </footer>
+</div>
+
+<script>
+    // Local storage से reviews लोड करें और बुकिंग स्टेटस
+    let currentBooking = localStorage.getItem("monuBookingDone") === "true";
+    let reviewsArray = [];
+
+    function loadReviews() {
+        const stored = localStorage.getItem("monuReviews");
+        if(stored) {
+            reviewsArray = JSON.parse(stored);
+        } else {
+            reviewsArray = [];
+        }
+        displayReviews();
+    }
+
+    function displayReviews() {
+        const container = document.getElementById("allReviews");
+        if(!container) return;
+        if(reviewsArray.length === 0) {
+            container.innerHTML = '<p style="color: gray;">अभी कोई रिव्यू नहीं। स्लॉट बुक करने के बाद पहला रिव्यू आप दें!</p>';
+            return;
+        }
+        let html = '';
+        for(let rev of reviewsArray) {
+            let stars = '';
+            for(let i=1;i<=5;i++) {
+                stars += i <= rev.rating ? '★' : '☆';
+            }
+            html += `<div class="review-card">
+                        <div class="star-rating">${stars}</div>
+                        <strong>${rev.name || "ग्राहक"}</strong> 
+                        <span style="color:#666;">(${rev.date})</span>
+                        <p>${rev.comment}</p>
+                     </div>`;
+        }
+        container.innerHTML = html;
+    }
+
+    function saveReview(name, rating, comment) {
+        const newReview = {
+            name: name,
+            rating: rating,
+            comment: comment,
+            date: new Date().toLocaleDateString('hi-IN')
+        };
+        reviewsArray.unshift(newReview);
+        localStorage.setItem("monuReviews", JSON.stringify(reviewsArray));
+        displayReviews();
+    }
+
+    // बुकिंग फॉर्म हैंडलर
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        const name = document.getElementById("customerName").value.trim();
+        const mobile = document.getElementById("customerMobile").value.trim();
+        const address = document.getElementById("storeAddress").value.trim();
+        const service = document.getElementById("serviceType").value;
+
+        if(!name || !mobile || !address || !service) {
+            alert("कृपया सभी जानकारी भरें (नाम, मोबाइल, पता, सेवा)");
+            return;
+        }
+
+        // बुकिंग सफल
+        localStorage.setItem("monuBookingDone", "true");
+        localStorage.setItem("monuCustomerName", name);
+        currentBooking = true;
+
+        document.getElementById("bookingMessage").innerHTML = "🎉 आपका स्लॉट बुक हो गया! अब नीचे रिव्यू दे सकते हैं। 🎉";
+        // रिव्यू सेक्शन दिखाएं
+        document.getElementById("reviewSection").style.display = "block";
+        
+        // फॉर्म रीसेट करें
+        document.getElementById("bookingForm").reset();
+        
+        // स्क्रॉल रिव्यू सेक्शन तक
+        document.getElementById("reviewSection").scrollIntoView({ behavior: "smooth" });
+    });
+
+    // स्टार रेटिंग सेटअप
+    const starsDiv = document.getElementById("ratingStars");
+    const ratingInput = document.getElementById("selectedRating");
+    let currentRating = 0;
+
+    if(starsDiv) {
+        starsDiv.addEventListener("click", function(e) {
+            const rect = starsDiv.getBoundingClientRect();
+            const clickX = e.clientX - rect.left;
+            const starWidth = rect.width / 5;
+            const starIndex = Math.floor(clickX / starWidth) + 1;
+            if(starIndex >=1 && starIndex <=5) {
+                currentRating = starIndex;
+                ratingInput.value = currentRating;
+                updateStarsDisplay(currentRating);
+            }
+        });
+    }
+
+    function updateStarsDisplay(rating) {
+        let starsHtml = '';
+        for(let i=1; i<=5; i++) {
+            starsHtml += (i <= rating) ? '★' : '☆';
+        }
+        starsDiv.innerHTML = starsHtml;
+    }
+
+    // रिव्यू सबमिट
+    const submitReviewBtn = document.getElementById("submitReviewBtn");
+    if(submitReviewBtn) {
+        submitReviewBtn.addEventListener("click", function() {
+            if(!currentBooking && localStorage.getItem("monuBookingDone") !== "true") {
+                alert("कृपया पहले स्लॉट बुक करें (ऊपर फॉर्म भरें)");
+                return;
+            }
+            const rating = parseInt(ratingInput.value);
+            if(!rating || rating < 1 || rating > 5) {
+                alert("कृपया स्टार्स पर क्लिक करके रेटिंग दें (1 से 5 स्टार)");
+                return;
+            }
+            const reviewComment = document.getElementById("reviewText").value.trim();
+            if(reviewComment === "") {
+                alert("कृपया अपना रिव्यू लिखें");
+                return;
+            }
+            const customerName = localStorage.getItem("monuCustomerName") || "ग्राहक";
+            saveReview(customerName, rating, reviewComment);
+            document.getElementById("reviewSuccess").innerHTML = "🙏 धन्यवाद! आपका रिव्यू सफलतापूर्वक जोड़ दिया गया।";
+            document.getElementById("reviewText").value = "";
+            ratingInput.value = "0";
+            currentRating = 0;
+            updateStarsDisplay(0);
+            setTimeout(() => {
+                document.getElementById("reviewSuccess").innerHTML = "";
+            }, 3000);
+        });
+    }
+
+    // पेज लोड होने पर पुरानी बुकिंग हो तो रिव्यू सेक्शन दिखाएं
+    window.addEventListener("DOMContentLoaded", function() {
+        loadReviews();
+        if(localStorage.getItem("monuBookingDone") === "true") {
+            currentBooking = true;
+            document.getElementById("reviewSection").style.display = "block";
+        }
+    });
+</script>
+</body>
+</html>
